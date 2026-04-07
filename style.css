@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    transition: 0.5s;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.6);
+    height: 100vh;
+    text-align: center;
+    padding-top: 80px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 15px;
+    background: linear-gradient(45deg,#ff9a9e,#fad0c4);
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px pink;
+}
+
+#timer {
+    font-size: 60px;
+}
+
+.home-bg { background:url('home.jpg'); background-size:cover; }
+.anime-bg { background:url('study.jpg'); background-size:cover; }
+.kpop-bg { background:url('kpop.jpg'); background-size:cover; }

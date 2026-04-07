@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BTS Study</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background:url('bts.jpg'); background-size:cover;">
+
+<div class="overlay">
+
+    <h1>💜 Study with BTS</h1>
+
+    <h3 id="streak">🔥 Streak: 0</h3>
+
+    <img src="bts1.jpg" width="250">
+
+    <p id="timer">25:00</p>
+
+    <input type="number" id="customTime">
+    <button onclick="setTime()">Set Time</button>
+
+    <br><br>
+
+    <button onclick="startTimer()">Start</button>
+    <button onclick="resetTimer()">Reset</button>
+
+    <h2>📚 Tasks</h2>
+    <input id="taskInput">
+    <button onclick="addTask()">Add</button>
+
+    <ul id="taskList"></ul>
+
+    <h3>🎧 Music</h3>
+    <audio controls autoplay loop>
+        <source src="music.mp3">
+    </audio>
+
+    <br><br>
+    <button onclick="goBack()">⬅ Back</button>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+function goBack(){
+    window.location.href = "kpop.html";
+}
+</script>
+
+</body>
+</html>
